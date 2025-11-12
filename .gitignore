@@ -1,0 +1,44 @@
+# Qualitative Research Analysis System - Git Ignore File
+# This file prevents sensitive research data from being committed to git
+
+# Interview transcripts (contain sensitive participant data)
+interviews/*.txt
+interviews/*.docx
+interviews/*.pdf
+interviews/*.json
+interviews/*.doc
+interviews/*.rtf
+
+# Research context (may contain confidential information)
+context/research_question.txt
+context/interview_guidelines.txt
+context/theoretical_frameworks.txt
+
+# Analysis state and outputs (contain coded data)
+state/*
+!state/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Keep folder structure but ignore contents
+# (These lines allow empty folders to be tracked)
+!interviews/.gitkeep
+!context/.gitkeep
+!state/.gitkeep
+!outputs/.gitkeep
